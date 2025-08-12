@@ -1,0 +1,44 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background-image:url("https://t4.ftcdn.net/jpg/07/74/13/79/240_F_774137968_xAzfNL6M7wdFEChNJCrNQVQ73TOqg4L0.jpg");
+    background-size:cover; 
+    background-position: center;
+}
+
+#login-form {
+    background-color:lightgrey;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+}
+
+#login-form input[type="text"],
+#login-form input[type="password"] {
+    width: 80%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+    outline: none;
+}
+
+#login-form input[type="submit"] {
+    background-color: #ff9900;
+    color: #ffffff;
+    padding: 10px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    width: 80%;
+}
+
+#login-form input[type="submit"]:hover {
+    background-color: #ff8400;
+}
